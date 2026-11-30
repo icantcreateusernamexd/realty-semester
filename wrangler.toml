@@ -1,0 +1,15 @@
+name = "realty-semester"
+main = "dist/server/index.js"
+compatibility_date = "2026-11-13"
+workers_dev = true
+
+[build]
+command = "npm run build"
+watch_dir = "src"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "realty-semester-db"
+# The zero UUID is for local development. Replace it with your own D1 ID before deploying.
+database_id = "b5c99bca-7f6d-4d2d-b50e-4776104d597b"
+migrations_dir = "drizzle"
